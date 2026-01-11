@@ -1,0 +1,127 @@
+/* ----- RESET ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #2981b9;
+}
+
+/* ----- CONTAINER ----- */
+.app-container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: #f0f0f0;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ----- TITLE ----- */
+.title {
+  text-align: center;
+  font-size: 42px;
+  margin: 40px;
+  font-weight: 900;
+}
+
+/* ----- SEARCH BAR ----- */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  width: 80%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px 0 0 10px;
+  outline: none;
+  font-size: 16px;
+}
+
+.search-box button {
+  width: 60px;
+  border: none;
+  background: #29841b;
+  border-radius: 0 10px 10px 0;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #f0f0f0;
+}
+
+/* ----- CURRENT WEATHER ----- */
+.weather-now {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.weather-now h2 {
+  font-size: 28px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.weather-now .temp {
+  font-size: 60px;
+  font-weight: bold;
+}
+
+.weather-now img {
+  width: 120px;
+}
+
+.weather-now p {
+  font-size: 18px;
+  text-transform: capitalize;
+}
+
+/* ----- 5 DAYS FORECAST ----- */
+.forecast {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.day {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  flex: 1;
+}
+
+.day h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.day img {
+  width: 50px;
+}
+
+.temp-range {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* ----- RESPONSIVE ----- */
+@media (max-width: 480px) {
+  .forecast {
+    flex-direction: column;
+  }
+
+  .day {
+    margin-bottom: 10px;
+  }
+}
